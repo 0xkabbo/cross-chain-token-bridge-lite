@@ -1,0 +1,9 @@
+{
+  "name": "cross-chain-bridge-lite",
+  "version": "1.0.0",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1",
+    "ethers": "^6.10.0",
+    "hardhat": "^2.19.4"
+  }
+}
